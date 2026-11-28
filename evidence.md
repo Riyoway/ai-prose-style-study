@@ -2,6 +2,8 @@
 
 This narrative review covers selected public sources checked by 28 November 2026. Searches used English and local-language terms for reader judgments, genre comparisons, and measured linguistic features. The entries link to original studies or author manuscripts. Community observations and style guides are identified where used. Each result retains the population, model, and task on which it was observed.
 
+For GPT-6.2 and the Claude 5.5 and Fable 5.2 generation, see the [November 2026 update](2026-11-update.md).
+
 ## English
 
 **Reader studies.** Russell, Karpinska, and Iyyer studied 300 English nonfiction articles across five experiments. A majority vote by five selected readers who used LLMs for writing missed one article in those conditions. Four lower-experience readers performed near chance on the initial GPT-4o task. Experts mentioned vocabulary in 53.1% of their explanations, sentence structure in 35.9%, and uniform formatting in 15.0%. Those proportions include explanations for incorrect judgments. In earlier work on English self-presentations, Jakesch, Hancock, and Naaman found performance close to chance and showed that contractions and first-person language could mislead readers. Their generated profiles came from tuned GPT-2 and GPT-3 models. [Russell et al., ACL 2025](https://aclanthology.org/2025.acl-long.267/) · [Qualitative analysis](https://arxiv.org/html/2501.15654v2#S3) · [Jakesch et al., PNAS 2023](https://arxiv.org/abs/2206.07271)
@@ -50,7 +52,7 @@ Wang and colleagues' expert annotation of Zhihu answers notes generic help, repe
 
 **Reader study.** In Wang and colleagues' dialect tweet task, GPT-4o outputs were recognized as generated at rates ranging from 14.7% in the Levantine set to 53.3% in the Egyptian and Moroccan sets. The short tweet task, dialects, and selected annotators shape those results. Arabic news datasets and other annotation formats in the same study yielded different results. For formal product documentation, choose the region's preferred terminology and confirm how numerals, Latin product names, and links appear inside right-to-left text. [Wang et al., ACL 2026, Table 4 and Appendix D.1](https://aclanthology.org/2026.acl-long.639/) · [Locale guidance](https://learn.microsoft.com/globalization/reference/microsoft-style-guides)
 
-## ChatGPT, GPT checkpoints, and Claude
+## Earlier ChatGPT, GPT, and Claude comparisons
 
 | Comparison | What the study establishes |
 | --- | --- |
